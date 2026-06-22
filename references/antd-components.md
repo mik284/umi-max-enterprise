@@ -180,7 +180,7 @@ Prefer `ModalForm` from `@ant-design/pro-components` for simple cases. Use raw M
 </Modal>
 ```
 
-Always set `destroyOnClose` to reset form state between opens.
+Always set `destroyOnClose` to reset form state between opens. (antd 5.25+ also accepts `destroyOnHidden` as the newer name for the same behavior — `destroyOnClose` is deprecated in antd v6 but still works throughout v5; use whichever convention the rest of the project already uses.)
 
 ### Drawer for detail / edit panels
 
@@ -343,6 +343,6 @@ Use `<Text type="secondary">` instead of raw grey CSS — it respects theme and 
 
 - Calling `message.success()` as a static import — loses theme and dark mode; use `App.useApp()`.
 - Overriding antd styles with `.ant-*` CSS selectors — use `ConfigProvider` design tokens.
-- Not setting `destroyOnClose` on `Modal`/`Drawer` with forms — state leaks between opens.
+- Not setting `destroyOnClose` (or `destroyOnHidden` in antd 5.25+) on `Modal`/`Drawer` with forms — state leaks between opens.
 - Using `antd` Form when `ProForm` is available — duplicates layout/submission boilerplate.
 - Using `antd` Table for CRUD list pages when `ProTable` handles search/pagination automatically.
