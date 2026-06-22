@@ -2,6 +2,8 @@
 
 Umi Max's access plugin gives role/permission-based access control without hand-rolled `<PrivateRoute>` wrappers. It depends on the `initialState` plugin (the `@@initialState` Model — see `data-flow.md`), so both must be enabled together.
 
+> **Advanced RBAC patterns** — dynamic server-driven menus, multi-tenant roles, permission arrays as Sets, and global unauthenticated redirect — are in `rbac.md`. This file covers the core API; read `rbac.md` for enterprise-scale patterns.
+
 ## Enabling
 
 ```ts
