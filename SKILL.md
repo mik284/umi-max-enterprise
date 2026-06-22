@@ -3,7 +3,7 @@ name: umi-max
 description: Conventions and patterns for building enterprise apps with Umi Max (@umijs/max), Ant Design Pro, RBAC, ProTable, GraphQL, and the built-in request layer. Use this whenever the user is working in an Umi Max project — mentions "umi", "@umijs/max", "umi max", "Ant Design Pro", ProTable, ProForm, ProLayout, or files like config/config.ts, src/app.tsx, src/access.ts, src/models, or src/services in a project using the `max` CLI. Covers convention-based routing, the Model data-flow system (useModel), the built-in request layer (axios + ahooks useRequest), the access/permissions plugin (useAccess, <Access>), RBAC with dynamic server-driven menus, ProTable for data-heavy list pages, GraphQL integration via Apollo Client or urql, and the ProLayout-based layout & menu system.
 license: MIT
 metadata:
-  author: community
+  author: mik284
   version: "2.0"
 ---
 
